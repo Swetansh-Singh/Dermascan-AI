@@ -1,0 +1,92 @@
+# =========================================
+# Python & Virtual Environments
+# =========================================
+.venv/
+venv/
+env/
+ENV/
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# =========================================
+# Temporary Files, Caches & Matplotlib
+# =========================================
+tmp/
+temp/
+.cache/
+.pytest_cache/
+.coverage
+htmlcov/
+*.log
+
+# =========================================
+# Node.js & Next.js Frontend
+# =========================================
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+frontend/build/
+frontend/.turbo/
+frontend/.vercel/
+frontend/*.tsbuildinfo
+frontend/npm-debug.log*
+frontend/yarn-debug.log*
+frontend/yarn-error.log*
+frontend/.pnpm-debug.log*
+
+# =========================================
+# Model Checkpoints & Large Data
+# =========================================
+*.pth
+*.pt
+*.bin
+*.onnx
+*.safetensors
+data/raw/
+data/processed/
+
+# =========================================
+# OS & IDE Files
+# =========================================
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# =========================================
+# Environment Variables
+# =========================================
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
