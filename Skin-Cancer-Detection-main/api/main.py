@@ -26,8 +26,8 @@ from inference.predictor import SkinLesionPredictor
 from data.create_samples import generate_sample_images
 
 app = FastAPI(
-    title="DermaScan AI Clinical API",
-    description="REST API for deep learning skin lesion analysis and Grad-CAM explainability",
+    title="DermaScan AI API",
+    description="REST API for local HAM10000 Vision Transformer skin lesion classification, Attention Rollout heatmaps, and lesion focus detection.",
     version="2.0.0"
 )
 
@@ -128,7 +128,7 @@ async def analyze_image(
     file: Optional[UploadFile] = File(None),
     sample_id: Optional[str] = Query(None)
 ):
-    """Performs deep learning lesion classification and Grad-CAM visual heatmap generation."""
+    """Performs ViT lesion classification, Attention Rollout heatmap generation, and lesion focus detection."""
     predictor = get_predictor()
 
     try:
